@@ -1,4 +1,5 @@
 # Manifesto
-**Chapter 1 journey through the rain**
+## Chapter 1
+**Journey Through the Rain**
 
 > my socks are wet
